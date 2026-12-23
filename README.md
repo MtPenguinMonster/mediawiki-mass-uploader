@@ -21,3 +21,10 @@ In the folder called "up", place every file that you want to upload. Tieteran.we
 ### Step 5
 Run `massupload.sh` to upload a bunch of files to the wiki.
 
+## Common Errors
+### Permission Denied
+This means that you haven't given permission for both shell scripts to run. This can be fixed using `chmod`:
+```
+$ chmod +x upload.sh
+$ chmod +x massupload.sh
+```
